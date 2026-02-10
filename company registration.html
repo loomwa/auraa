@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"
+<head>
+    <meta charset="UTF-8"/>
+ <title>Company Registration/service request  Form</title>
+</head>
+<body>
+    <h1>Company Registration/service request Form</h1>
+    <form action="#" method="post">
+
+    </form>
+</body><!DOCTYPE html>
+
+<!-- Personal Information --><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Company Registration / Service Request Form</title>
+</head>
+<body>
+
+    <h1>Company Registration / Service Request Form</h1>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname"
+                   required minlength="3" maxlength="50"
+                   pattern="[A-Za-z ]+">
+            <br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone"
+                   required pattern="[0-9]{10}">
+        </fieldset>
+
+        <br>
+
+        <!-- Company Information -->
+        <fieldset>
+            <legend>Company Information</legend>
+
+            <label for="companyname">Company Name:</label><br>
+            <input type="text" id="companyname" name="companyname"
+                   required minlength="2" maxlength="100">
+            <br><br>
+
+            <label for="website">Company Website:</label><br>
+            <input type="url" id="website" name="website" required>
+            <br><br>
+
+            <label for="size">Company Size:</label><br>
+            <select id="size" name="size" required>
+                <option value="">--Select Size--</option>
+                <option value="small">Small</option>
+                <option value="medium">Medium</option>
+                <option value="large">Large</option>
+            </select>
+            <br><br>
+
+            <label for="industry">Industry:</label><br>
+            <input type="text" id="industry" name="industry"
+                   required minlength="3" maxlength="50">
+        </fieldset>
+
+        <br>
+
+        <!-- Service Request -->
+        <fieldset>
+            <legend>Service Request</legend>
+
+            <p>Service Type:</p>
+            <input type="radio" id="consulting" name="service" value="consulting" required>
+            <label for="consulting">Consulting</label><br>
+
+            <input type="radio" id="development" name="service" value="development">
+            <label for="development">Development</label><br>
+
+            <input type="radio" id="support" name="service" value="support">
+            <label for="support">Support</label>
+
+            <br><br>
+
+            <p>Preferred Contact Method:</p>
+            <input type="checkbox" id="emailcontact" name="contactmethod" value="email">
+            <label for="emailcontact">Email</label><br>
+
+            <input type="checkbox" id="phonecontact" name="contactmethod" value="phone">
+            <label for="phonecontact">Phone</label><br>
+
+            <input type="checkbox" id="smscontact" name="contactmethod" value="sms">
+            <label for="smscontact">SMS</label>
+
+            <br><br>
+
+            <label for="date">Appointment Date:</label><br>
+            <input type="date" id="date" name="date" required>
+            <br><br>
+
+            <label for="time">Appointment Time:</label><br>
+            <input type="time" id="time" name="time" required>
+            <br><br>
+
+            <label for="budget">Budget Range:</label><br>
+            <input type="number" id="budget" name="budget"
+                   required min="100" max="100000">
+        </fieldset>
+
+        <br>
+
+        <!-- Message and Agreement -->
+        <fieldset>
+            <legend>Message and Agreement</legend>
+
+            <label for="message">Additional Information:</label><br>
+            <textarea id="message" name="message"
+                      required minlength="10" maxlength="300"></textarea>
+            <br><br>
+
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the Terms and Conditions</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
+</html>
